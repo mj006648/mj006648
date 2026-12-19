@@ -9,9 +9,9 @@
   - **M.S.** in Artificial Intelligence, GIST *(Mar. 2025 – Feb. 2027)*
   - **B.S.** in Computer Engineering, Mokpo National University *(Mar. 2019 – Feb. 2025)*, **Ranked 1st in the department**
 - **Research:** Cloud-native data lakehouse orchestration for Trident Workflow, integrating high-performance computing (HPC), modeling and simulation (M&S), artificial intelligence (AI), and high-performance data analytics (HPDA).
-- **Resume:** [Curriculum Vitae](./cv.pdf)
-- **Docker Hub:** [ich6648](https://hub.docker.com/u/ich6648)
-- **Publications:** [DBpia](https://www.dbpia.co.kr/author/authorDetail?ancId=108338721)
+- **Resume:** [ChangHyeon's Resume.pdf](./cv.pdf)
+- **Docker Hub:** [hub.docker.com/u/ich6648](https://hub.docker.com/u/ich6648)
+- **Publications:** [DBpia author profile](https://www.dbpia.co.kr/author/authorDetail?ancId=108338721)
 
 ##  **Stats**
 <a href="https://github.com/mj006648">
