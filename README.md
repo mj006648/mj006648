@@ -1,13 +1,17 @@
 #  Welcome! Glad You're Here
 
-##  **About Me**
-- **Name:** Changhyeon Im
+## About Me
+
+- **Name:** ChangHyeon Im
 - **Affiliation:** [GIST AI Graduate School](https://ai.gist.ac.kr/ai/), [NetAI Lab](https://netai.smartx.kr/)
-- **Major:** Computer Science (B.S.) · Artificial Intelligence (M.S.)
-- **Research:** Developing open-source-based cloud-native data lakehouse orchestration frameworks for HPC, M&S, AI, and HPDA workloads
-- **Resume:** [Changhyeon's Resume.pdf](./cv.pdf)
-- **Docker Hub:** [hub.docker.com/u/ich6648](https://hub.docker.com/u/ich6648)
-- **Publications:** [DBpia author profile](https://www.dbpia.co.kr/author/authorDetail?ancId=108338721)
+- **Education:**
+  - **Ph.D.** in Artificial Intelligence, GIST *(Mar. 2027 – )*
+  - **M.S.** in Artificial Intelligence, GIST *(Mar. 2025 – Feb. 2027)*
+  - **B.S.** in Computer Engineering, Mokpo National University *(Mar. 2019 – Feb. 2025)*, **Ranked 1st in the department**
+- **Research:** Cloud-native data lakehouse orchestration for Trident Workflow, integrating high-performance computing (HPC), modeling and simulation (M&S), artificial intelligence (AI), and high-performance data analytics (HPDA).
+- **Resume:** [Curriculum Vitae](./cv.pdf)
+- **Docker Hub:** [ich6648](https://hub.docker.com/u/ich6648)
+- **Publications:** [DBpia](https://www.dbpia.co.kr/author/authorDetail?ancId=108338721)
 
 ##  **Stats**
 <a href="https://github.com/mj006648">
