@@ -5,8 +5,8 @@
 - **Name:** ChangHyeon Im
 - **Affiliation:** [GIST AI Graduate School](https://ai.gist.ac.kr/ai/), [NetAI Lab](https://netai.smartx.kr/)
 - **Education:**
-  - **Ph.D.** in Artificial Intelligence, GIST *(Mar. 2027 – )*
-  - **M.S.** in Artificial Intelligence, GIST *(Mar. 2025 – Feb. 2027)*
+  - **Ph.D.**, Department of Artificial Intelligence, GIST *(Mar. 2027 – )*
+  - **M.S.**, GIST AI Graduate School *(Mar. 2025 – Feb. 2027)*
   - **B.S.** in Computer Engineering, Mokpo National University *(Mar. 2019 – Feb. 2025)*, **Ranked 1st in the department**
 - **Research:** Cloud-native data lakehouse orchestration for Trident Workflow, integrating high-performance computing (HPC), modeling and simulation (M&S), artificial intelligence (AI), and high-performance data analytics (HPDA).
 - **Resume:** [ChangHyeon's Resume.pdf](./cv.pdf)
@@ -17,6 +17,8 @@
 <a href="https://github.com/mj006648">
   <img src="https://github-readme-stats2-eosin.vercel.app/api?username=mj006648&theme=holi&show_icons=true&card_width=400&cache_seconds=1800&count_private=true&include_all_commits=true&v=20260701" width="400" alt="Changhyeon's GitHub stats" />
 </a>
+
+First merged PR in Apache Iceberg · [#17739 — Filter views from HiveCatalog table listings](https://github.com/apache/iceberg/pull/17739) · Dec. 24, 2026
 
 ##  **Open Source Contribution**
 
